@@ -1,0 +1,97 @@
+{
+  "plan_id": "variant-e-final-engineering-plan",
+  "plan_status": "hackathon_engineering_concept_not_for_construction",
+  "units": "m",
+  "building": {
+    "width": 160.0,
+    "height": 130.0,
+    "floor_area_m2": 20800.0
+  },
+  "external_truck_yard": {
+    "width": 160.0,
+    "depth": 28.0,
+    "area_m2": 4480.0,
+    "included_in_floor_area": false
+  },
+  "official_reference": {
+    "minimum_m2": 20000.0,
+    "maximum_m2": 24000.0,
+    "source": "official evaluation reference"
+  },
+  "area_budget": [
+    {"category": "process_and_equipment", "area_m2": 7250.0},
+    {"category": "operational_buffers", "area_m2": 6408.0},
+    {"category": "maintenance_utilities_and_service", "area_m2": 1758.0},
+    {"category": "aisles_safety_and_reserve", "area_m2": 1968.0},
+    {"category": "dock_gate_staging_and_loading", "area_m2": 3416.0}
+  ],
+  "zones": [
+    {"id": "Z-IN", "name": "Зона входного накопления", "x": 0, "y": 0, "width": 14, "height": 50, "area_class": "process_and_equipment"},
+    {"id": "Z-OPEN", "name": "Вскрытие палет и КТЯ", "x": 14, "y": 0, "width": 12, "height": 50, "area_class": "process_and_equipment"},
+    {"id": "Z-ID", "name": "Извлечение и идентификация", "x": 26, "y": 0, "width": 10, "height": 50, "area_class": "process_and_equipment"},
+    {"id": "Z-SORT", "name": "Ядро из 18 сортировочных модулей и 2 резервных мест", "x": 36, "y": 0, "width": 54, "height": 50, "area_class": "process_and_equipment"},
+    {"id": "Z-OUT", "name": "80 горячих и 320 холодных выходов", "x": 90, "y": 0, "width": 10, "height": 50, "area_class": "process_and_equipment"},
+    {"id": "Z-PACK", "name": "Упаковка и закрытие КТЯ", "x": 100, "y": 0, "width": 45, "height": 50, "area_class": "process_and_equipment"},
+    {"id": "Z-MAINT-A", "name": "Ремонтная мастерская и запасные части", "x": 145, "y": 0, "width": 15, "height": 50, "area_class": "maintenance_utilities_and_service"},
+    {"id": "Z-EXC", "name": "Возврат и формирование КТЯ, исключения и отходы", "x": 0, "y": 50, "width": 20, "height": 32, "area_class": "operational_buffers"},
+    {"id": "Z-STOR", "name": "Входное накопление и хранение пустых КТЯ", "x": 20, "y": 50, "width": 16, "height": 32, "area_class": "operational_buffers"},
+    {"id": "Z-SBUF", "name": "Обслуживание сортировочных модулей и накопление", "x": 36, "y": 50, "width": 54, "height": 32, "area_class": "operational_buffers"},
+    {"id": "Z-DBUF", "name": "Буферы КТЯ по направлениям", "x": 90, "y": 50, "width": 10, "height": 32, "area_class": "operational_buffers"},
+    {"id": "Z-PBUF", "name": "Буферы упаковки и палетирования", "x": 100, "y": 50, "width": 45, "height": 32, "area_class": "operational_buffers"},
+    {"id": "Z-MAINT-B", "name": "Инженерные системы и сервисный доступ", "x": 145, "y": 50, "width": 15, "height": 32, "area_class": "maintenance_utilities_and_service"},
+    {"id": "Z-RES", "name": "Резерв расширения и нештатных ситуаций", "x": 0, "y": 82, "width": 28, "height": 26, "area_class": "aisles_safety_and_reserve"},
+    {"id": "Z-XAISLE", "name": "Защищённый поперечный коридор", "x": 28, "y": 82, "width": 24, "height": 26, "area_class": "aisles_safety_and_reserve"},
+    {"id": "Z-OBUF", "name": "Накопление выходных палет", "x": 52, "y": 82, "width": 68, "height": 26, "area_class": "operational_buffers"},
+    {"id": "Z-GSTAGE", "name": "Накопление по маршрутам у 24 ворот", "x": 120, "y": 82, "width": 40, "height": 26, "area_class": "dock_gate_staging_and_loading"},
+    {"id": "Z-HUMAN", "name": "Защищённый пешеходный коридор с готовностью к AMR", "x": 0, "y": 108, "width": 28, "height": 22, "area_class": "aisles_safety_and_reserve"},
+    {"id": "Z-SERVICE", "name": "Сервисный коридор ворот", "x": 28, "y": 108, "width": 24, "height": 22, "area_class": "maintenance_utilities_and_service"},
+    {"id": "Z-DOCK", "name": "24 погрузочных ворот и перегрузочная площадка", "x": 52, "y": 108, "width": 108, "height": 22, "area_class": "dock_gate_staging_and_loading"}
+  ],
+  "equipment": [
+    {"family": "sorter_module", "count": 18, "unit_width_m": 6.0, "unit_length_m": 18.0, "zone": "Z-SORT", "configuration_field": "sorter_count", "capacity_per_unit_items_per_hour": 10000},
+    {"family": "sorter_reserve_bay", "count": 2, "unit_width_m": 6.0, "unit_length_m": 18.0, "zone": "Z-SORT", "configuration_field": null},
+    {"family": "box_opener", "count": 15, "unit_width_m": 3.0, "unit_length_m": 4.0, "zone": "Z-OPEN", "configuration_field": "box_opener_count"},
+    {"family": "packing_workplace", "count": 139, "unit_width_m": 3.0, "unit_length_m": 4.0, "zone": "Z-PACK", "configuration_field": "operator_count"},
+    {"family": "box_closer", "count": 12, "unit_width_m": 2.0, "unit_length_m": 3.0, "zone": "Z-PACK", "configuration_field": "box_closer_count"},
+    {"family": "box_former", "count": 6, "unit_width_m": 3.0, "unit_length_m": 4.0, "zone": "Z-EXC", "configuration_field": "box_former_count"},
+    {"family": "exception_station", "count": 4, "unit_width_m": 3.0, "unit_length_m": 4.0, "zone": "Z-EXC", "configuration_field": "exception_station_count"},
+    {"family": "waste_removal_position", "count": 6, "unit_width_m": 3.0, "unit_length_m": 4.0, "zone": "Z-EXC", "configuration_field": "waste_removal_count"},
+    {"family": "logical_destination", "count": 400, "unit_width_m": 0.8, "unit_length_m": 1.2, "zone": "Z-OUT", "configuration_field": "destination_count"},
+    {"family": "outbound_gate", "count": 24, "unit_width_m": 4.0, "unit_length_m": 22.0, "zone": "Z-DOCK", "configuration_field": "outbound_gate_count"}
+  ],
+  "clearances": [
+    {"id": "C-EQUIP", "name": "Зона обслуживания стационарного оборудования", "width_m": 1.2, "classification": "team engineering assumption"},
+    {"id": "C-HUMAN", "name": "Защищённый пешеходный маршрут", "width_m": 1.8, "classification": "team engineering assumption"},
+    {"id": "C-AMR", "name": "Изолированный двусторонний маршрут с готовностью к AMR", "width_m": 4.0, "classification": "team engineering assumption"},
+    {"id": "C-FORK", "name": "Двусторонний коридор обработки палет", "width_m": 4.5, "classification": "team engineering assumption"},
+    {"id": "C-TRUCK", "name": "Внешняя полоса движения машин", "width_m": 7.0, "classification": "team engineering assumption"},
+    {"id": "C-CROSS", "name": "Защитный буфер пересечения у ворот", "width_m": 2.0, "classification": "team engineering assumption"}
+  ],
+  "paths": [
+    {"id": "P-HUMAN", "name": "Защищённый маршрут персонала", "kind": "human", "width_m": 1.8, "points": [[3, 118], [26, 118], [26, 86], [34, 86], [34, 4], [143, 4], [143, 78]]},
+    {"id": "P-AMR", "name": "Изолированный контур с готовностью к AMR; в базовой конфигурации роботов нет", "kind": "robot", "width_m": 4.0, "points": [[8, 96], [34, 96], [34, 74], [96, 74], [96, 88], [152, 88]]},
+    {"id": "P-PALLET", "name": "Маршрут обработки палет и КТЯ", "kind": "material", "width_m": 4.5, "points": [[9, 44], [34, 44], [54, 58], [96, 58], [122, 74], [122, 101], [76, 101], [76, 117]]},
+    {"id": "P-MAINT", "name": "Контур обслуживания сортировочных модулей", "kind": "maintenance", "width_m": 1.2, "points": [[34, 2], [92, 2], [92, 52], [34, 52], [34, 2]]},
+    {"id": "P-TRUCK-IN", "name": "Односторонний въезд машин", "kind": "truck", "width_m": 7.0, "points": [[160, 148], [126, 148], [126, 136], [108, 136]]},
+    {"id": "P-TRUCK-OUT", "name": "Односторонний выезд машин", "kind": "truck", "width_m": 7.0, "points": [[104, 136], [72, 136], [72, 148], [0, 148]]}
+  ],
+  "safety_zones": [
+    {"id": "S-DOCK", "name": "Зона, закрытая для пешеходов у ворот", "x": 52, "y": 106, "width": 108, "height": 4},
+    {"id": "S-WASTE", "name": "Зона отделения отходов", "x": 0, "y": 50, "width": 10, "height": 16},
+    {"id": "S-EXCEPTION", "name": "Зона обработки исключений", "x": 10, "y": 50, "width": 10, "height": 16}
+  ],
+  "gate_staging": {
+    "gate_count": 24,
+    "pallets_per_truck": 16,
+    "trucks_buffered_per_gate_min": 1.5,
+    "trucks_buffered_per_gate_max": 2.0,
+    "pallet_positions_per_gate_min": 24,
+    "pallet_positions_per_gate_max": 32,
+    "total_pallet_positions_min": 576,
+    "total_pallet_positions_max": 768,
+    "pallet_footprint_m2": 0.96,
+    "raw_footprint_min_m2": 552.96,
+    "raw_footprint_max_m2": 737.28,
+    "allocated_gate_staging_m2": 1040.0
+  }
+}

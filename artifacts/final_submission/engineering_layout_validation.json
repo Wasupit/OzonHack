@@ -1,0 +1,81 @@
+{
+  "area_budget_m2": {
+    "aisles_safety_and_reserve": 1968.0,
+    "dock_gate_staging_and_loading": 3416.0,
+    "maintenance_utilities_and_service": 1758.0,
+    "operational_buffers": 6408.0,
+    "process_and_equipment": 7250.0
+  },
+  "building_dimensions_m": [
+    160.0,
+    130.0
+  ],
+  "calculated_floor_area_m2": 20800.0,
+  "clearance_count": 6,
+  "declared_floor_area_m2": 20800.0,
+  "equipment_configuration_mismatches": [],
+  "equipment_footprint_by_zone_m2": {
+    "Z-DOCK": 2112.0,
+    "Z-EXC": 192.0,
+    "Z-OPEN": 180.0,
+    "Z-OUT": 384.0,
+    "Z-PACK": 1740.0,
+    "Z-SORT": 2160.0
+  },
+  "equipment_footprint_overflows": [],
+  "equipment_footprint_total_m2": 6768.0,
+  "equipment_zone_capacity_m2": {
+    "Z-DBUF": 320.0,
+    "Z-DOCK": 2376.0,
+    "Z-EXC": 640.0,
+    "Z-GSTAGE": 1040.0,
+    "Z-HUMAN": 616.0,
+    "Z-ID": 500.0,
+    "Z-IN": 700.0,
+    "Z-MAINT-A": 750.0,
+    "Z-MAINT-B": 480.0,
+    "Z-OBUF": 1768.0,
+    "Z-OPEN": 600.0,
+    "Z-OUT": 500.0,
+    "Z-PACK": 2250.0,
+    "Z-PBUF": 1440.0,
+    "Z-RES": 728.0,
+    "Z-SBUF": 1728.0,
+    "Z-SERVICE": 528.0,
+    "Z-SORT": 2700.0,
+    "Z-STOR": 512.0,
+    "Z-XAISLE": 624.0
+  },
+  "errors": [],
+  "external_yard_area_m2": 4480.0,
+  "external_yard_included_in_floor_area": false,
+  "gate_count": 24,
+  "gate_staging_allocated_m2": 1040.0,
+  "gate_staging_positions": [
+    576,
+    768
+  ],
+  "gate_staging_raw_footprint_m2": [
+    552.96,
+    737.28
+  ],
+  "official_reference_m2": [
+    20000.0,
+    24000.0
+  ],
+  "path_kinds": [
+    "human",
+    "maintenance",
+    "material",
+    "robot",
+    "truck"
+  ],
+  "plan_id": "variant-e-final-engineering-plan",
+  "plan_status": "hackathon_engineering_concept_not_for_construction",
+  "source_sha256": "7d6580916adbef5ed691012b442dedd27f0b655df319d01196050a32221b2123",
+  "status": "passed",
+  "within_official_reference": true,
+  "zone_area_total_m2": 20800.0,
+  "zone_count": 20,
+  "zone_overlap_count": 0
+}

@@ -1,0 +1,90 @@
+{
+  "barcode_return_flow": {
+    "rejoins_sorter_and_outbound": true,
+    "result": {
+      "case": "barcode_failure_100pct_return_100pct",
+      "completed": true,
+      "events_executed": 1490,
+      "exception_completed_items_kpi": 0.0,
+      "items_completed": 540,
+      "items_created": 540,
+      "normal_completed_items_kpi": 540.0,
+      "trucks_completed": 1,
+      "used_gate_busy_times_hours": [
+        2.0
+      ],
+      "validation_status": "passed",
+      "virtual_time_hours": 2.6112,
+      "wall_time_seconds": 5.556250899997394
+    }
+  },
+  "demand_rate_control": {
+    "120000_items_per_hour_second_pallet_spacing_hours": 0.0045,
+    "80000_items_per_hour_second_pallet_spacing_hours": 0.00675,
+    "causal": true
+  },
+  "destination_accumulation_probe": {
+    "closure_reason": "full",
+    "conserved": true,
+    "destination_id": "destination-probe",
+    "fill_count": 27,
+    "input_contributions": [
+      {
+        "batch_id": "item-batch-000000000000",
+        "quantity": 10
+      },
+      {
+        "batch_id": "item-batch-000000000001",
+        "quantity": 17
+      }
+    ],
+    "output_kty_id": "new-kty-000000000000",
+    "route_id": "route-probe"
+  },
+  "runtime": {
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.10"
+  },
+  "sorter_capacity_control": {
+    "20000_items_per_hour_service_hours_for_27_items": 0.00135,
+    "5000_items_per_hour_service_hours_for_27_items": 0.0054,
+    "causal": true
+  },
+  "status": "passed",
+  "truck_cycle_control": {
+    "baseline": {
+      "case": "baseline_2h",
+      "completed": true,
+      "events_executed": 1394,
+      "exception_completed_items_kpi": 0.0,
+      "items_completed": 540,
+      "items_created": 540,
+      "normal_completed_items_kpi": 540.0,
+      "trucks_completed": 1,
+      "used_gate_busy_times_hours": [
+        2.0
+      ],
+      "validation_status": "passed",
+      "virtual_time_hours": 2.5872,
+      "wall_time_seconds": 5.085627900003601
+    },
+    "causal": true,
+    "shorter_cycle": {
+      "case": "truck_cycle_1_8h",
+      "completed": true,
+      "events_executed": 1394,
+      "exception_completed_items_kpi": 0.0,
+      "items_completed": 540,
+      "items_created": 540,
+      "normal_completed_items_kpi": 540.0,
+      "trucks_completed": 1,
+      "used_gate_busy_times_hours": [
+        1.8000000000000003
+      ],
+      "validation_status": "passed",
+      "virtual_time_hours": 2.3872000000000004,
+      "wall_time_seconds": 5.2212355000010575
+    },
+    "virtual_time_delta_hours": 0.19999999999999973
+  }
+}

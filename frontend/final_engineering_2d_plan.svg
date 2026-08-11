@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1260" viewBox="0 0 1700 1260" role="img" aria-labelledby="title description">
+<title id="title">Итоговая инженерная планировка — вариант E</title>
+<desc id="description">Размерный блок-план 160 на 130 метров: оборудование, буферы, коридоры, маршруты персонала, роботов и машин, зоны обслуживания, 24 ворот и расчётная площадь здания 20 800 квадратных метров.</desc>
+<style>
+text{font-family:Segoe UI,Arial,sans-serif;fill:#172033}.title{font-size:26px;font-weight:700}.subtitle{font-size:14px;fill:#475569}.zone{stroke:#334155;stroke-width:1}.zone-label{font-size:10px;font-weight:600;text-anchor:middle}.zone-dim{font-size:9px;text-anchor:middle;fill:#475569}.path{fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.82}.safety{fill:#ef4444;fill-opacity:.10;stroke:#b91c1c;stroke-width:1.5;stroke-dasharray:5 4}.gate{fill:#0f172a}.dimension{stroke:#0f172a;stroke-width:1}.dimension-text{font-size:12px;font-weight:700;text-anchor:middle}.legend{font-size:12px}.small{font-size:10px;fill:#475569}.yard{fill:#f8fafc;stroke:#64748b;stroke-width:1.5;stroke-dasharray:8 5}.equipment-note{font-size:11px}.north{font-size:18px;font-weight:700}</style>
+<text class="title" x="125.0" y="34">ИТОГОВАЯ ИНЖЕНЕРНАЯ ПЛАНИРОВКА — ВАРИАНТ E</text>
+<text class="subtitle" x="125.0" y="58">Инженерная концепция для хакатона • не рабочий чертёж • здание 160 × 130 м = 20 800 м² • внешний двор исключён</text>
+<rect x="125.0" y="105.0" width="1120.0" height="910.0" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<rect class="zone" x="125.0" y="105.0" width="98.0" height="350.0" fill="#dbeafe"><title>Зона входного накопления</title></rect>
+<text class="zone-label" x="174.0" y="269.0"><tspan x="174.0" dy="0">Зона входного</tspan><tspan x="174.0" dy="11">накопления</tspan></text>
+<text class="zone-dim" x="174.0" y="295.0">14 × 50 м</text>
+<rect class="zone" x="223.0" y="105.0" width="84.0" height="350.0" fill="#dbeafe"><title>Вскрытие палет и КТЯ</title></rect>
+<text class="zone-label" x="265.0" y="269.0"><tspan x="265.0" dy="0">Вскрытие палет</tspan><tspan x="265.0" dy="11">и КТЯ</tspan></text>
+<text class="zone-dim" x="265.0" y="295.0">12 × 50 м</text>
+<rect class="zone" x="307.0" y="105.0" width="70.0" height="350.0" fill="#dbeafe"><title>Извлечение и идентификация</title></rect>
+<text class="zone-label" x="342.0" y="269.0"><tspan x="342.0" dy="0">Извлечение и</tspan><tspan x="342.0" dy="11">идентификация</tspan></text>
+<text class="zone-dim" x="342.0" y="295.0">10 × 50 м</text>
+<rect class="zone" x="377.0" y="105.0" width="378.0" height="350.0" fill="#dbeafe"><title>Ядро из 18 сортировочных модулей и 2 резервных мест</title></rect>
+<text class="zone-label" x="566.0" y="275.0"><tspan x="566.0" dy="0">Ядро из 18 сортировочных модулей и 2 резервных мест</tspan></text>
+<text class="zone-dim" x="566.0" y="290.0">54 × 50 м</text>
+<rect class="zone" x="755.0" y="105.0" width="70.0" height="350.0" fill="#dbeafe"><title>80 горячих и 320 холодных выходов</title></rect>
+<text class="zone-label" x="790.0" y="263.0"><tspan x="790.0" dy="0">80 горячих и</tspan><tspan x="790.0" dy="11">320 холодных</tspan><tspan x="790.0" dy="11">выходов</tspan></text>
+<text class="zone-dim" x="790.0" y="300.0">10 × 50 м</text>
+<rect class="zone" x="825.0" y="105.0" width="315.0" height="350.0" fill="#dbeafe"><title>Упаковка и закрытие КТЯ</title></rect>
+<text class="zone-label" x="982.5" y="275.0"><tspan x="982.5" dy="0">Упаковка и закрытие КТЯ</tspan></text>
+<text class="zone-dim" x="982.5" y="290.0">45 × 50 м</text>
+<rect class="zone" x="1140.0" y="105.0" width="105.0" height="350.0" fill="#fef3c7"><title>Ремонтная мастерская и запасные части</title></rect>
+<text class="zone-label" x="1192.5" y="263.0"><tspan x="1192.5" dy="0">Ремонтная</tspan><tspan x="1192.5" dy="11">мастерская и</tspan><tspan x="1192.5" dy="11">запасные части</tspan></text>
+<text class="zone-dim" x="1192.5" y="300.0">15 × 50 м</text>
+<rect class="zone" x="125.0" y="455.0" width="140.0" height="224.0" fill="#dcfce7"><title>Возврат и формирование КТЯ, исключения и отходы</title></rect>
+<text class="zone-label" x="195.0" y="556.0"><tspan x="195.0" dy="0">Возврат и формирование</tspan><tspan x="195.0" dy="11">КТЯ, исключения и отходы</tspan></text>
+<text class="zone-dim" x="195.0" y="582.0">20 × 32 м</text>
+<rect class="zone" x="265.0" y="455.0" width="112.0" height="224.0" fill="#dcfce7"><title>Входное накопление и хранение пустых КТЯ</title></rect>
+<text class="zone-label" x="321.0" y="556.0"><tspan x="321.0" dy="0">Входное накопление и</tspan><tspan x="321.0" dy="11">хранение пустых КТЯ</tspan></text>
+<text class="zone-dim" x="321.0" y="582.0">16 × 32 м</text>
+<rect class="zone" x="377.0" y="455.0" width="378.0" height="224.0" fill="#dcfce7"><title>Обслуживание сортировочных модулей и накопление</title></rect>
+<text class="zone-label" x="566.0" y="562.0"><tspan x="566.0" dy="0">Обслуживание сортировочных модулей и накопление</tspan></text>
+<text class="zone-dim" x="566.0" y="577.0">54 × 32 м</text>
+<rect class="zone" x="755.0" y="455.0" width="70.0" height="224.0" fill="#dcfce7"><title>Буферы КТЯ по направлениям</title></rect>
+<text class="zone-label" x="790.0" y="550.0"><tspan x="790.0" dy="0">Буферы КТЯ</tspan><tspan x="790.0" dy="11">по</tspan><tspan x="790.0" dy="11">направлениям</tspan></text>
+<text class="zone-dim" x="790.0" y="587.0">10 × 32 м</text>
+<rect class="zone" x="825.0" y="455.0" width="315.0" height="224.0" fill="#dcfce7"><title>Буферы упаковки и палетирования</title></rect>
+<text class="zone-label" x="982.5" y="562.0"><tspan x="982.5" dy="0">Буферы упаковки и палетирования</tspan></text>
+<text class="zone-dim" x="982.5" y="577.0">45 × 32 м</text>
+<rect class="zone" x="1140.0" y="455.0" width="105.0" height="224.0" fill="#fef3c7"><title>Инженерные системы и сервисный доступ</title></rect>
+<text class="zone-label" x="1192.5" y="556.0"><tspan x="1192.5" dy="0">Инженерные системы</tspan><tspan x="1192.5" dy="11">и сервисный доступ</tspan></text>
+<text class="zone-dim" x="1192.5" y="582.0">15 × 32 м</text>
+<rect class="zone" x="125.0" y="679.0" width="196.0" height="182.0" fill="#f3e8ff"><title>Резерв расширения и нештатных ситуаций</title></rect>
+<text class="zone-label" x="223.0" y="759.0"><tspan x="223.0" dy="0">Резерв расширения и нештатных</tspan><tspan x="223.0" dy="11">ситуаций</tspan></text>
+<text class="zone-dim" x="223.0" y="785.0">28 × 26 м</text>
+<rect class="zone" x="321.0" y="679.0" width="168.0" height="182.0" fill="#f3e8ff"><title>Защищённый поперечный коридор</title></rect>
+<text class="zone-label" x="405.0" y="765.0"><tspan x="405.0" dy="0">Защищённый поперечный коридор</tspan></text>
+<text class="zone-dim" x="405.0" y="780.0">24 × 26 м</text>
+<rect class="zone" x="489.0" y="679.0" width="476.0" height="182.0" fill="#dcfce7"><title>Накопление выходных палет</title></rect>
+<text class="zone-label" x="727.0" y="765.0"><tspan x="727.0" dy="0">Накопление выходных палет</tspan></text>
+<text class="zone-dim" x="727.0" y="780.0">68 × 26 м</text>
+<rect class="zone" x="965.0" y="679.0" width="280.0" height="182.0" fill="#fed7aa"><title>Накопление по маршрутам у 24 ворот</title></rect>
+<text class="zone-label" x="1105.0" y="765.0"><tspan x="1105.0" dy="0">Накопление по маршрутам у 24 ворот</tspan></text>
+<text class="zone-dim" x="1105.0" y="780.0">40 × 26 м</text>
+<rect class="zone" x="125.0" y="861.0" width="196.0" height="154.0" fill="#f3e8ff"><title>Защищённый пешеходный коридор с готовностью к AMR</title></rect>
+<text class="zone-label" x="223.0" y="927.0"><tspan x="223.0" dy="0">Защищённый пешеходный коридор с</tspan><tspan x="223.0" dy="11">готовностью к AMR</tspan></text>
+<text class="zone-dim" x="223.0" y="953.0">28 × 22 м</text>
+<rect class="zone" x="321.0" y="861.0" width="168.0" height="154.0" fill="#fef3c7"><title>Сервисный коридор ворот</title></rect>
+<text class="zone-label" x="405.0" y="933.0"><tspan x="405.0" dy="0">Сервисный коридор ворот</tspan></text>
+<text class="zone-dim" x="405.0" y="948.0">24 × 22 м</text>
+<rect class="zone" x="489.0" y="861.0" width="756.0" height="154.0" fill="#fed7aa"><title>24 погрузочных ворот и перегрузочная площадка</title></rect>
+<text class="zone-label" x="867.0" y="933.0"><tspan x="867.0" dy="0">24 погрузочных ворот и перегрузочная площадка</tspan></text>
+<text class="zone-dim" x="867.0" y="948.0">108 × 22 м</text>
+<rect class="yard" x="125.0" y="1015.0" width="1120.0" height="196.0"/>
+<text class="zone-label" x="685.0" y="1199.0">ВНЕШНЯЯ ПЛОЩАДКА ДЛЯ МАШИН 160 × 28 м — НЕ ВХОДИТ В ПЛОЩАДЬ ЗДАНИЯ</text>
+<rect class="safety" x="489.0" y="847.0" width="756.0" height="28.0"><title>Зона, закрытая для пешеходов у ворот</title></rect>
+<rect class="safety" x="125.0" y="455.0" width="70.0" height="112.0"><title>Зона отделения отходов</title></rect>
+<rect class="safety" x="195.0" y="455.0" width="70.0" height="112.0"><title>Зона обработки исключений</title></rect>
+<polyline class="path" points="146.0,931.0 307.0,931.0 307.0,707.0 363.0,707.0 363.0,133.0 1126.0,133.0 1126.0,651.0" stroke="#2563eb" stroke-width="3.0"><title>Защищённый маршрут персонала: 1,8 м</title></polyline>
+<polyline class="path" points="181.0,777.0 363.0,777.0 363.0,623.0 797.0,623.0 797.0,721.0 1189.0,721.0" stroke="#7c3aed" stroke-width="5.8" stroke-dasharray="7 5"><title>Изолированный контур с готовностью к AMR; в базовой конфигурации роботов нет: 4,0 м</title></polyline>
+<polyline class="path" points="188.0,413.0 363.0,413.0 503.0,511.0 797.0,511.0 979.0,623.0 979.0,812.0 657.0,812.0 657.0,924.0" stroke="#059669" stroke-width="6.5249999999999995"><title>Маршрут обработки палет и КТЯ: 4,5 м</title></polyline>
+<polyline class="path" points="363.0,119.0 769.0,119.0 769.0,469.0 363.0,469.0 363.0,119.0" stroke="#a16207" stroke-width="3.0" stroke-dasharray="7 5"><title>Контур обслуживания сортировочных модулей: 1,2 м</title></polyline>
+<polyline class="path" points="1245.0,1141.0 1007.0,1141.0 1007.0,1057.0 881.0,1057.0" stroke="#dc2626" stroke-width="10.15"><title>Односторонний въезд машин: 7,0 м</title></polyline>
+<polyline class="path" points="853.0,1057.0 629.0,1057.0 629.0,1141.0 125.0,1141.0" stroke="#dc2626" stroke-width="10.15"><title>Односторонний выезд машин: 7,0 м</title></polyline>
+<rect class="gate" x="489.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 01</title></rect>
+<text class="small" x="503.0" y="996.6" text-anchor="middle">01</text>
+<rect class="gate" x="520.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 02</title></rect>
+<text class="small" x="534.5" y="996.6" text-anchor="middle">02</text>
+<rect class="gate" x="552.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 03</title></rect>
+<text class="small" x="566.0" y="996.6" text-anchor="middle">03</text>
+<rect class="gate" x="583.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 04</title></rect>
+<text class="small" x="597.5" y="996.6" text-anchor="middle">04</text>
+<rect class="gate" x="615.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 05</title></rect>
+<text class="small" x="629.0" y="996.6" text-anchor="middle">05</text>
+<rect class="gate" x="646.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 06</title></rect>
+<text class="small" x="660.5" y="996.6" text-anchor="middle">06</text>
+<rect class="gate" x="678.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 07</title></rect>
+<text class="small" x="692.0" y="996.6" text-anchor="middle">07</text>
+<rect class="gate" x="709.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 08</title></rect>
+<text class="small" x="723.5" y="996.6" text-anchor="middle">08</text>
+<rect class="gate" x="741.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 09</title></rect>
+<text class="small" x="755.0" y="996.6" text-anchor="middle">09</text>
+<rect class="gate" x="772.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 10</title></rect>
+<text class="small" x="786.5" y="996.6" text-anchor="middle">10</text>
+<rect class="gate" x="804.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 11</title></rect>
+<text class="small" x="818.0" y="996.6" text-anchor="middle">11</text>
+<rect class="gate" x="835.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 12</title></rect>
+<text class="small" x="849.5" y="996.6" text-anchor="middle">12</text>
+<rect class="gate" x="867.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 13</title></rect>
+<text class="small" x="881.0" y="996.6" text-anchor="middle">13</text>
+<rect class="gate" x="898.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 14</title></rect>
+<text class="small" x="912.5" y="996.6" text-anchor="middle">14</text>
+<rect class="gate" x="930.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 15</title></rect>
+<text class="small" x="944.0" y="996.6" text-anchor="middle">15</text>
+<rect class="gate" x="961.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 16</title></rect>
+<text class="small" x="975.5" y="996.6" text-anchor="middle">16</text>
+<rect class="gate" x="993.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 17</title></rect>
+<text class="small" x="1007.0" y="996.6" text-anchor="middle">17</text>
+<rect class="gate" x="1024.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 18</title></rect>
+<text class="small" x="1038.5" y="996.6" text-anchor="middle">18</text>
+<rect class="gate" x="1056.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 19</title></rect>
+<text class="small" x="1070.0" y="996.6" text-anchor="middle">19</text>
+<rect class="gate" x="1087.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 20</title></rect>
+<text class="small" x="1101.5" y="996.6" text-anchor="middle">20</text>
+<rect class="gate" x="1119.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 21</title></rect>
+<text class="small" x="1133.0" y="996.6" text-anchor="middle">21</text>
+<rect class="gate" x="1150.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 22</title></rect>
+<text class="small" x="1164.5" y="996.6" text-anchor="middle">22</text>
+<rect class="gate" x="1182.0" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 23</title></rect>
+<text class="small" x="1196.0" y="996.6" text-anchor="middle">23</text>
+<rect class="gate" x="1213.5" y="999.6" width="28.0" height="15.400000000000002"><title>Ворота 24</title></rect>
+<text class="small" x="1227.5" y="996.6" text-anchor="middle">24</text>
+<line class="dimension" x1="125.0" y1="87.0" x2="1245.0" y2="87.0"/>
+<line class="dimension" x1="125.0" y1="82.0" x2="125.0" y2="92.0"/>
+<line class="dimension" x1="1245.0" y1="82.0" x2="1245.0" y2="92.0"/>
+<text class="dimension-text" x="685.0" y="82.0">160 м</text>
+<line class="dimension" x1="105.0" y1="105.0" x2="105.0" y2="1015.0"/>
+<text class="dimension-text" transform="translate(94.0,560.0) rotate(-90)">130 м</text>
+<text class="north" x="1207.0" y="129.0">С ↑</text>
+<text class="title" x="1280" y="125" font-size="18">ОБОСНОВАНИЕ ПЛАНИРОВКИ</text>
+<rect x="1280" y="148" width="18" height="14" fill="#dbeafe" stroke="#334155"/>
+<text class="legend" x="1306" y="160">процессы и оборудование</text>
+<rect x="1280" y="173" width="18" height="14" fill="#dcfce7" stroke="#334155"/>
+<text class="legend" x="1306" y="185">операционные буферы</text>
+<rect x="1280" y="198" width="18" height="14" fill="#fef3c7" stroke="#334155"/>
+<text class="legend" x="1306" y="210">обслуживание и инженерные системы</text>
+<rect x="1280" y="223" width="18" height="14" fill="#f3e8ff" stroke="#334155"/>
+<text class="legend" x="1306" y="235">коридоры, безопасность и резерв</text>
+<rect x="1280" y="248" width="18" height="14" fill="#fed7aa" stroke="#334155"/>
+<text class="legend" x="1306" y="260">накопление у ворот и погрузка</text>
+<line x1="1280" y1="306" x2="1300" y2="306" stroke="#2563eb" stroke-width="5"/>
+<text class="legend" x="1308" y="310">маршрут персонала</text>
+<line x1="1280" y1="330" x2="1300" y2="330" stroke="#7c3aed" stroke-width="5"/>
+<text class="legend" x="1308" y="334">маршрут роботов</text>
+<line x1="1280" y1="354" x2="1300" y2="354" stroke="#059669" stroke-width="5"/>
+<text class="legend" x="1308" y="358">маршрут материалов</text>
+<line x1="1280" y1="378" x2="1300" y2="378" stroke="#a16207" stroke-width="5"/>
+<text class="legend" x="1308" y="382">маршрут обслуживания</text>
+<line x1="1280" y1="402" x2="1300" y2="402" stroke="#dc2626" stroke-width="5"/>
+<text class="legend" x="1308" y="406">маршрут машин</text>
+<text class="title" x="1280" y="455" font-size="16">ВЫБРАННАЯ КОНФИГУРАЦИЯ</text>
+<text class="equipment-note" x="1280" y="479">• 18 действующих сортировочных модулей + 2 резервных места</text>
+<text class="equipment-note" x="1280" y="499">• 15 установок вскрытия КТЯ • 139 общих операторских позиций</text>
+<text class="equipment-note" x="1280" y="519">• 12 установок закрытия КТЯ • 6 формирователей КТЯ</text>
+<text class="equipment-note" x="1280" y="539">• 4 станции исключений • 6 мест удаления отходов</text>
+<text class="equipment-note" x="1280" y="559">• 400 логических направлений: 80 горячих / 320 холодных</text>
+<text class="equipment-note" x="1280" y="579">• 24 ворот • 576–768 палетомест накопления</text>
+<text class="equipment-note" x="1280" y="599">• Цикл ворот динамически резервируется на 2 ч</text>
+<text class="equipment-note" x="1280" y="619">• Выходные КТЯ: полный / по тайм-ауту / частичный в конце прогона</text>
+<text class="small" x="1280" y="665">Проверка геометрии и площади оборудования: ПРОЙДЕНА</text>
+<text class="small" x="1280" y="682">Пересечения зон: 0</text>
+<text class="small" x="1280" y="699">Официальный ориентир: 20 000–24 000 м²</text>
+<text class="small" x="1280" y="716">Расчётная площадь: 20 800 м² (в пределах ориентира)</text>
+</svg>

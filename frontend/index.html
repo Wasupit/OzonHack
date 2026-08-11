@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Цифровой двойник сортировочного центра Ozon</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <h1>Цифровой двойник сортировочного центра Ozon</h1>
+        <p>Моделирование, аналитика, ограниченная оптимизация и инженерная проверка</p>
+      </div>
+      <div class="header-actions">
+        <button id="demoModeButton" type="button">Запустить демонстрационный сценарий</button>
+        <button id="presentationModeButton" type="button">Режим презентации</button>
+        <button id="refreshButton" type="button">Обновить результаты</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <nav aria-label="Разделы цифрового двойника">
+          <button class="nav-button active" data-section="overview">Обзор</button>
+          <button class="nav-button" data-section="simulation">Моделирование</button>
+          <button class="nav-button" data-section="experiments">Эксперименты</button>
+          <button class="nav-button" data-section="optimization">Оптимизация</button>
+          <button class="nav-button" data-section="analytics">Аналитика</button>
+          <button class="nav-button" data-section="bottlenecks">Узкие места</button>
+          <button class="nav-button" data-section="recommendations">Рекомендации</button>
+          <button class="nav-button" data-section="playback">Воспроизведение</button>
+          <button class="nav-button" data-section="timeline">Хронология</button>
+          <button class="nav-button" data-section="heatmaps">Карты загрузки</button>
+          <button class="nav-button" data-section="validation">Проверка</button>
+          <button class="nav-button" data-section="exports">Экспорт</button>
+        </nav>
+        <section class="run-panel">
+          <h2>Текущий прогон</h2>
+          <dl id="currentRunSummary"></dl>
+        </section>
+      </aside>
+
+      <section class="content">
+        <section id="overview" class="page-section active">
+          <div class="section-heading">
+            <h2>Обзор</h2>
+            <span id="healthBadge" class="badge">проверка…</span>
+          </div>
+          <div id="baselineCards" class="metric-grid"></div>
+          <div class="table-block">
+            <h3>Состояние модели</h3>
+            <table>
+              <tbody id="modelStatusTable"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="simulation" class="page-section">
+          <div class="section-heading">
+            <h2>Выполнить моделирование</h2>
+            <span class="badge">детерминированная модель</span>
+          </div>
+          <div class="control-grid">
+            <label>Входные палеты <input id="simPallets" type="number" min="1" max="20" value="1" /></label>
+            <label>Начальное число генератора <input id="simSeed" type="number" value="20260707" /></label>
+            <label>Предел событий <input id="simMaxEvents" type="number" min="1000" max="200000" value="20000" /></label>
+          </div>
+          <p class="notice">Демонстрационный сценарий и базовый прогон используют сокращённую нагрузку для быстрой проверки. Официальная конфигурация на 100 000 товаров/ч остаётся неизменной, но показанный прогон не является часовым производственным испытанием. В одну машину загружается до 16 палет с КТЯ; неполная последняя загрузка отмечается отдельно.</p>
+          <div class="button-row">
+            <button id="runSmokeButton" type="button">Выполнить проверочный прогон</button>
+            <button id="runBaselineButton" type="button">Выполнить прогон по официальной конфигурации</button>
+          </div>
+          <div id="simulationSummary" class="metric-grid"></div>
+        </section>
+
+        <section id="experiments" class="page-section">
+          <div class="section-heading">
+            <h2>Эксперименты</h2>
+            <span class="badge">сценарный анализ</span>
+          </div>
+          <div class="control-grid">
+            <label>Входные палеты <input id="experimentPallets" type="number" min="1" max="10" value="1" /></label>
+            <label>Начальное число генератора <input id="experimentSeed" type="number" value="20260707" /></label>
+            <label>Сценарии
+              <select id="experimentScenarios" multiple size="6">
+                <option value="baseline" selected>Базовый сценарий</option>
+                <option value="more_sorters" selected>Больше сортировочных модулей</option>
+                <option value="more_operators">Больше операторов</option>
+                <option value="larger_outbound_buffer">Увеличенный буфер отгрузки</option>
+                <option value="shorter_truck_cycle">Сокращённый цикл машины</option>
+                <option value="higher_queue_capacity">Увеличенная ёмкость очередей</option>
+                <option value="higher_packing_speed">Повышенная скорость упаковки</option>
+                <option value="higher_closing_speed">Повышенная скорость закрытия КТЯ</option>
+              </select>
+            </label>
+          </div>
+          <div class="button-row">
+            <button id="runExperimentButton" type="button">Выполнить эксперимент</button>
+            <button id="runSweepButton" type="button">Сравнить число сортировочных модулей</button>
+          </div>
+          <div class="table-block">
+            <h3>Результаты эксперимента</h3>
+            <table id="experimentTable"></table>
+          </div>
+        </section>
+
+        <section id="optimization" class="page-section">
+          <div class="section-heading">
+            <h2>Оптимизация</h2>
+            <span class="badge">модуль P9</span>
+          </div>
+          <div class="control-grid">
+            <label>Предел вариантов <input id="optCandidates" type="number" min="1" max="10" value="5" /></label>
+            <label>Предел оценок <input id="optEvaluations" type="number" min="1" max="10" value="4" /></label>
+            <label>Входные палеты <input id="optPallets" type="number" min="1" max="10" value="1" /></label>
+          </div>
+          <button id="runOptimizationButton" type="button">Выполнить оптимизацию</button>
+          <div class="table-block">
+            <h3>Рейтинг вариантов</h3>
+            <table id="optimizationTable"></table>
+          </div>
+        </section>
+
+        <section id="analytics" class="page-section">
+          <div class="section-heading">
+            <h2>Аналитика</h2>
+            <span class="badge">KPI блока P7</span>
+          </div>
+          <p class="notice">Интервальные значения рассчитаны по временным меткам событий за последние 1 минуту, 1 час, 12 и 24 часа модельного времени в пределах доступной истории прогона. Знак «-» означает, что для KPI доступно только значение за весь прогон; «0 (нет событий)» — что в интервале не было наблюдений.</p>
+          <table id="analyticsTable"></table>
+        </section>
+
+        <section id="bottlenecks" class="page-section">
+          <div class="section-heading">
+            <h2>Узкие места</h2>
+            <span class="badge">по приоритету</span>
+          </div>
+          <table id="bottleneckTable"></table>
+        </section>
+
+        <section id="recommendations" class="page-section">
+          <div class="section-heading">
+            <h2>Рекомендации</h2>
+            <span class="badge">с обоснованием</span>
+          </div>
+          <table id="recommendationTable"></table>
+        </section>
+
+        <section id="playback" class="page-section">
+          <div class="section-heading">
+            <h2>Воспроизведение потока</h2>
+            <span class="badge">по хронологии</span>
+          </div>
+          <p class="notice">Воспроизведение только показывает завершённую хронологию. Оно не изменяет модель, состояние склада, аналитику или результат оптимизации. Инженерная планировка с размерами представлена отдельно от этой логической схемы событий.</p>
+          <p><a class="button-link" href="/static/final_engineering_2d_plan.svg" target="_blank" rel="noopener">Открыть инженерную планировку 160 × 130 м</a></p>
+          <div class="playback-toolbar">
+            <button id="playbackBeginning" type="button">В начало</button>
+            <button id="playbackPlay" type="button">Воспроизвести</button>
+            <button id="playbackPause" type="button">Пауза</button>
+            <button id="playbackStep" type="button">Шаг</button>
+            <button id="playbackReset" type="button">Сбросить</button>
+            <button id="playbackEnd" type="button">В конец</button>
+            <label>Скорость
+              <select id="playbackSpeed">
+                <option value="0.25">0,25×</option>
+                <option value="0.5">0,5×</option>
+                <option value="1" selected>1×</option>
+                <option value="2">2×</option>
+                <option value="5">5×</option>
+                <option value="10">10×</option>
+              </select>
+            </label>
+          </div>
+          <label class="timeline-slider-label">Хронология
+            <input id="playbackSlider" type="range" min="0" max="1000" value="0" />
+          </label>
+          <div class="control-grid compact">
+            <label>Фильтр воспроизведения
+              <select id="playbackFilter">
+                <option value="all">Все события</option>
+                <option value="sorting">Только сортировка</option>
+                <option value="packing">Только упаковка</option>
+                <option value="outbound">Только отгрузка</option>
+                <option value="robot">Только роботы</option>
+                <option value="queue">Только события очередей</option>
+                <option value="failure">Только отказы</option>
+                <option value="bottleneck">Только узкие места</option>
+                <option value="recommendation">Только рекомендации</option>
+              </select>
+            </label>
+            <label>Карта загрузки
+              <select id="playbackHeatmap">
+                <option value="none">Не показывать</option>
+                <option value="queue">Загрузка очередей</option>
+                <option value="resource">Загрузка ресурсов</option>
+                <option value="gate">Загрузка ворот</option>
+                <option value="destination">Загрузка направлений</option>
+              </select>
+            </label>
+            <label>Масштаб
+              <select id="playbackZoom">
+                <option value="fit" selected>Вписать</option>
+                <option value="0.25">25%</option>
+                <option value="0.5">50%</option>
+                <option value="1">100%</option>
+                <option value="2">200%</option>
+                <option value="4">400%</option>
+              </select>
+            </label>
+          </div>
+          <div class="playback-disclosure">
+            <div>
+              <h3>Слои визуализации</h3>
+              <div id="playbackLayerControls" class="layer-controls"></div>
+            </div>
+            <div>
+              <h3>Обозначения потоков</h3>
+              <div id="playbackLegend" class="layout-legend"></div>
+            </div>
+          </div>
+          <div id="playbackStats" class="metric-grid"></div>
+          <div class="playback-layout">
+            <div id="playbackViewport" class="playback-viewport" aria-label="Воспроизведение потока склада"></div>
+            <aside class="playback-side">
+              <section class="info-panel">
+                <h3>Мини-карта</h3>
+                <div id="playbackMiniMap"></div>
+              </section>
+              <section class="info-panel">
+                <h3>Текущее узкое место</h3>
+                <div id="playbackBottleneck"></div>
+              </section>
+              <section class="info-panel">
+                <h3>Текущая рекомендация</h3>
+                <div id="playbackRecommendation"></div>
+              </section>
+              <section class="info-panel">
+                <h3>Проверка</h3>
+                <div id="playbackValidation"></div>
+              </section>
+              <section class="info-panel">
+                <h3>Выбранный объект</h3>
+                <div id="playbackSelection"></div>
+              </section>
+            </aside>
+          </div>
+          <div class="table-block">
+            <h3>Состояние ресурсов</h3>
+            <table id="playbackResourceTable"></table>
+          </div>
+          <div class="table-block">
+            <h3>Последние события</h3>
+            <table id="playbackRecordTable"></table>
+          </div>
+        </section>
+
+        <section id="timeline" class="page-section">
+          <div class="section-heading">
+            <h2>Хронология</h2>
+            <span class="badge">журнал выполнения</span>
+          </div>
+          <div class="control-grid compact">
+            <label>Тип события <input id="timelineEventFilter" type="text" placeholder="Например, вскрытие КТЯ" /></label>
+            <label>Объект <input id="timelineEntityFilter" type="text" placeholder="Идентификатор объекта" /></label>
+            <label>Ресурс <input id="timelineResourceFilter" type="text" placeholder="Идентификатор ресурса" /></label>
+            <button id="applyTimelineFilter" type="button">Применить</button>
+          </div>
+          <table id="timelineTable"></table>
+        </section>
+
+        <section id="heatmaps" class="page-section">
+          <div class="section-heading">
+            <h2>Карты загрузки</h2>
+            <span class="badge">по данным</span>
+          </div>
+          <div id="heatmapContainer" class="heatmap-grid"></div>
+        </section>
+
+        <section id="validation" class="page-section">
+          <div class="section-heading">
+            <h2>Проверка и калибровка</h2>
+            <span class="badge">доказательства P10</span>
+          </div>
+          <p class="notice">Раздел проверяет доказательства, расчёты и согласованность данных между слоями. Измеренный набор данных станции Ozon не предоставлен, поэтому матрица не является эмпирической производственной калибровкой.</p>
+          <div id="validationCards" class="metric-grid"></div>
+          <div class="table-block">
+            <h3>Матрица калибровки</h3>
+            <table id="calibrationTable"></table>
+          </div>
+          <div class="table-block">
+            <h3>Критические замечания</h3>
+            <table id="criticalFindingTable"></table>
+          </div>
+        </section>
+
+        <section id="exports" class="page-section">
+          <div class="section-heading">
+            <h2>Экспорт</h2>
+            <span class="badge">JSON и CSV</span>
+          </div>
+          <div class="button-row">
+            <button id="loadJsonExportButton" type="button">Показать JSON</button>
+            <button id="loadCsvExportButton" type="button">Показать CSV</button>
+          </div>
+          <pre id="exportOutput"></pre>
+        </section>
+      </section>
+    </main>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="layoutTooltip" class="layout-tooltip" role="tooltip"></div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

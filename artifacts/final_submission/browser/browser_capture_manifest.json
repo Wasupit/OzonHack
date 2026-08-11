@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "source_url": "http://127.0.0.1:8000",
+  "run_id": "smoke-f949943b4e",
+  "run_summary": {
+    "scenario_id": "smoke_baseline",
+    "scenario_name": "Smoke_Baseline",
+    "status": "completed",
+    "engineering_score": 92.77768759018758,
+    "duration": 2.5872,
+    "events_executed": 1394,
+    "virtual_time": 2.5872,
+    "items_completed": 540,
+    "inbound_kty_completed": 20,
+    "kty_entities_completed": 40,
+    "truck_equivalents_required": 1,
+    "truck_capacity_equivalents": 0.125,
+    "truck_dispatch_events": 1,
+    "validation_status": "passed",
+    "timeline_events": 1394,
+    "timeline_operations": 3053,
+    "acceptance": {
+      "accepted": true,
+      "status": "accepted",
+      "confidence": 93.55,
+      "reasons": [
+        "accepted"
+      ],
+      "critical_findings": []
+    },
+    "run_completed": true,
+    "replay_valid": true,
+    "routing_evidence": {
+      "input_batch_count": 20,
+      "mixed_destination_batch_count": 20,
+      "assigned_items": 540,
+      "output_items": 540,
+      "item_conservation": true,
+      "output_kty_count": 40,
+      "output_destination_count": 40,
+      "destination_pure_output_kty": true,
+      "closure_counts": {
+        "timeout_partial": 40
+      },
+      "closure_policy": "full_or_timeout_with_end_of_run_partial",
+      "fill_timeout_hours": 0.5,
+      "gate_cycle_hours": 2,
+      "used_gate_busy_times_hours": [
+        2
+      ],
+      "gate_cycle_reservation_applied": true
+    }
+  },
+  "captures": [
+    "01_overview_final.png",
+    "02_playback_final.png",
+    "03_simulation_evidence_final.png",
+    "04_analytics_final.png",
+    "05_bottlenecks_final.png",
+    "06_validation_final.png"
+  ]
+}
